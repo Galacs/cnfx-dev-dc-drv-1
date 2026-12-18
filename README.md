@@ -1,5 +1,7 @@
 # CNFX Dev DC Driver 1
 
+*2026-04-11 - 2026-04-13*
+
 Dual 5V 1.5A DC motor driver for the cnfx series
 
 ## IC List
@@ -10,6 +12,11 @@ Dual 5V 1.5A DC motor driver for the cnfx series
 - WS2812B (RGB addressable led)
 - TPS259472 (+5V input efuse)
 - DRV8837 (Integrated H-Bridge)
+
+## Related repositories
+
+- [Galacs/cnfx-dc-drv](https://github.com/Galacs/cnfx-dc-drv) (firmware for this board)
+- [Valrobotik/cnfx-motor-lib](https://github.com/Valrobotik/cnfx-motor-lib) (CNFX motor firmware/library)
 
 ## Top preview
 
